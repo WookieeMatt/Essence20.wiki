@@ -4,10 +4,16 @@
 - Weapons
   - Trait/element dropdown
   - Button to add additional alternate effects
+  - Damage sometimes displays `[object Object]` instead of a number
 - Spectrum Features (below)
 - Zords - Hide Science and Social on sheet
 - Set manifest to raw in system.json so we can update in-app
    - https://raw.githubusercontent.com/WookieeMatt/Essence20/main/system.json
+- Add more buttons for displaying skills/features/etc into chat
+
+### UI Organization
+- Skills/specializations
+- Essences are currently grouped with movement and conditioning
 
 ### Questions/Things to Investigate
 - NPCs - Should they just be removed?
