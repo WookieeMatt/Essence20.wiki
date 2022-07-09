@@ -19,10 +19,10 @@
 
 ### Questions/Things to Investigate
 - NPCs - Should they just be removed?
-- Ranger Features need to be their own set
-  - Ones that consume power versus ones that don't
-  - Figure out what these are called and where to put them in the sheet
-- Perks? Did I remove them?
+- Ranger Perks need to be a separate tab
+- Powers tab should contain abilities that consume Personal Power
+  - Add cost field
+  - Button to use and decrement Personal Power
 - For weapons, should all elements and traits be within one dropdown?
 - Figure out Zord Combiners
 - Getting all item types to work as drag and drop
