@@ -25,7 +25,6 @@
 
 ### Questions/Things to Investigate
 - NPCs - Should they just be removed?
-
 - For weapons, should all elements and traits be within one dropdown?
 - Figure out Zord Combiners
 - Getting all item types to work as drag and drop
