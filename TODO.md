@@ -12,6 +12,7 @@
    - https://raw.githubusercontent.com/WookieeMatt/Essence20/main/system.json
    - https://github.com/WookieeMatt/Essence20/pull/63
 - Add more buttons for displaying skills/features/etc into chat
+- Stop using deprecated foo.data and use foo.system instead
 
 ### UI Organization
 - Skills/specializations
