@@ -1,5 +1,6 @@
 ### Miscellaneous TODOs
-- Rolling - Add specialized checkbox to dialog box (useful for story points)
+- Rolling - Add specialized checkbox to dialog box
+  - https://github.com/WookieeMatt/Essence20/pull/63
 - Button to roll initiative next to dropdown
 - Weapons
   - Trait/element dropdown
@@ -9,6 +10,7 @@
 - Zords - Hide Science and Social on sheet
 - Set manifest to raw in system.json so we can update in-app
    - https://raw.githubusercontent.com/WookieeMatt/Essence20/main/system.json
+   - https://github.com/WookieeMatt/Essence20/pull/63
 - Add more buttons for displaying skills/features/etc into chat
 
 ### UI Organization
