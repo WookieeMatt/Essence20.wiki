@@ -21,7 +21,7 @@
 - NPCs - Should they just be removed?
 - Ranger Perks need to be a separate tab
 - Powers tab should contain abilities that consume Personal Power
-  - Add cost field
+  - All seem to cost 1
   - Button to use and decrement Personal Power
 - For weapons, should all elements and traits be within one dropdown?
 - Figure out Zord Combiners
