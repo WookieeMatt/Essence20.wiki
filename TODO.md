@@ -1,0 +1,51 @@
+### Miscellaneous TODOs
+- Rolling - Add specialized checkbox to dialog box (useful for story points)
+- Button to roll initiative next to dropdown
+- Weapons
+  - Trait/element dropdown
+  - Button to add additional alternate effects
+- Spectrum Features (below)
+- Zords - Hide Science and Social on sheet
+- Set manifest to raw in system.json so we can update in-app
+   - https://raw.githubusercontent.com/WookieeMatt/Essence20/main/system.json
+
+### Questions/Things to Investigate
+- NPCs - Should they just be removed?
+- Ranger Features need to be their own set
+  - Ones that consume power versus ones that don't
+  - Figure out what these are called and where to put them in the sheet
+- Perks? Did I remove them?
+- For weapons, should all elements and traits be within one dropdown?
+- Figure out Zord Combiners
+- Getting all item types to work as drag and drop
+- Where to add each Spectrum Feature on sheet?
+
+### Spectrum Features
+- Black - Quips and Speeches
+  - Page 32
+  - Consumable resource (max 11)
+  - Add int field to sheet
+    - Button to decrement and send message to chat
+- Blue - Idea Points
+  - Page 37
+  - Consumable resource (max 8)
+  - Add int field to sheet
+    - Button to decrement and send message to chat
+- Green - Solo strike
+  - Page 44
+  - Add upshift dropdown to sheet (max 4)
+- Pink - Volley Shots
+  - Page 47
+  - Consumes Personal Power
+  - Add int field to sheet for # of shots (max 6)
+- Red - Power Strike
+  - Page 52
+  - Consumes Personal Power
+  - Add amount of damage to sheet (max 4)
+- Yellow - Follow-up Die
+  - Page 55
+  - Consumes Personal Power
+  - Add upshift dropdown to sheet (1d2/4/6/8/10)
+- White - Grid Relic Skill Die
+  - Page 60
+  - Skill dice can be set in the weapon as normal; shouldn't need to do anything here
