@@ -13,6 +13,11 @@
    - https://github.com/WookieeMatt/Essence20/pull/63
 - Add more buttons for displaying skills/features/etc into chat
 - Stop using deprecated foo.data and use foo.system instead
+- Ranger Perks need to be a separate tab
+  - https://github.com/WookieeMatt/Essence20/pull/64
+- Powers tab should contain abilities that consume Personal Power
+  - All seem to cost 1
+  - Button to use and decrement Personal Power
 
 ### UI Organization
 - Skills/specializations
@@ -20,10 +25,7 @@
 
 ### Questions/Things to Investigate
 - NPCs - Should they just be removed?
-- Ranger Perks need to be a separate tab
-- Powers tab should contain abilities that consume Personal Power
-  - All seem to cost 1
-  - Button to use and decrement Personal Power
+
 - For weapons, should all elements and traits be within one dropdown?
 - Figure out Zord Combiners
 - Getting all item types to work as drag and drop
