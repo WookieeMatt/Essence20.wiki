@@ -2,6 +2,7 @@
 - Rolling - Add specialized checkbox to dialog box
   - https://github.com/WookieeMatt/Essence20/pull/63
 - Button to roll initiative next to dropdown
+  - https://github.com/WookieeMatt/Essence20/pull/65
 - Weapons
   - Trait/element dropdown
   - Button to add additional alternate effects
