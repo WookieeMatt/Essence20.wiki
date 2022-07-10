@@ -9,6 +9,7 @@
     - This is possible but could be tricky
     - DnD5e has an example of this in their actor Feature dialogs for adding multiple damage formulas
     - See templates\items\parts\item-action.html line 38 and module\item\sheet.js line 294
+    - Also see template.json line 464 for data structure
   - Damage sometimes displays `[object Object]` instead of a number
 - Spectrum Features (below)
 - Zords - Hide Science and Social on sheet
