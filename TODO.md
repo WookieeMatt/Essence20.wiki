@@ -6,6 +6,9 @@
 - Weapons
   - Trait/element dropdown
   - Button to add additional alternate effects
+    - This is possible but could be tricky
+    - DnD5e has an example of this in their actor Feature dialogs for adding multiple damage formulas
+    - See templates\items\parts\item-action.html line 38 and module\item\sheet.js line 294
   - Damage sometimes displays `[object Object]` instead of a number
 - Spectrum Features (below)
 - Zords - Hide Science and Social on sheet
@@ -26,7 +29,6 @@
 
 ### Questions/Things to Investigate
 - NPCs - Should they just be removed?
-- For weapons, should all elements and traits be within one dropdown?
 - Figure out Zord Combiners
 - Getting all item types to work as drag and drop
 - Where to add each Spectrum Feature on sheet?
