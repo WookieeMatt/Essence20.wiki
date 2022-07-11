@@ -27,9 +27,11 @@
 ### UI Organization
 - Skills/specializations
 - Essences are currently grouped with movement and conditioning
+- Full redesign on Threat sheet to make it more Stat block-esque
 
 ### Questions/Things to Investigate
-- NPCs - Should they just be removed?
+- NPCs - Should they just be removed? - YES
+   - Merge NPC/Threat as one sheet
 - Figure out Zord Combiners
 - Getting all item types to work as drag and drop
 - Where to add each Spectrum Feature on sheet?
