@@ -80,7 +80,7 @@
 * Chips
   * None
 
-### Threat Traits
+### Traits
 * Text
   * Description
 * Chips
