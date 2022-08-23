@@ -59,16 +59,14 @@
 * Text
   * Description
   * Prerequisite
-  * Source
 * Chips
-  * None
+  * Source
 
 ### Powers
 * Text
   * Description
-  * Source
 * Chips
-  * None
+  * Source
 
 ### Resources
 * Text
