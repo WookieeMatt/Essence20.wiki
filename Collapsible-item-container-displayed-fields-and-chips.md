@@ -78,15 +78,15 @@
 * Text
   * Description
 * Chips
-  * None
+  * Action Type
+  * Cost
+  * Limited
 
 ### Traits
 * Text
   * Description
 * Chips
-  * Action Type
-  * Cost
-  * Limited
+  * None
 
 ### Weapons
 * Text
