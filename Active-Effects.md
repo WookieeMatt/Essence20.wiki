@@ -2,7 +2,6 @@ Here are the current fields that can be changed with Active Effects.
 
 ## Power Rangers Actor
 0: "conditioning"
-
 1: "description"
 2: "health.max"
 3: "health.min"
@@ -83,6 +82,7 @@ Here are the current fields that can be changed with Active Effects.
 78: "essences.smarts"
 79: "level"
 80: "notes"
+
 
 ## GI Joe Actor
 0: "conditioning"
