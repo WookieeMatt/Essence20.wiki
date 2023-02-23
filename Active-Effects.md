@@ -1,254 +1,253 @@
 Here are the current fields that can be changed with Active Effects. 
 
 ## Power Rangers Actor
-* 0: "conditioning"
-* 1: "description"
-* 2: "health.max"
-* 3: "health.min"
-* 4: "health.value"
-* 5: "initiative"
-* 6: "movement.aerial"
-* 7: "movement.ground"
-* 8: "movement.swim"
-* 9: "size"
-* 10: "skills.strength.athletics.isSpecialized"
-* 11: "skills.strength.athletics.modifier"
-* 12: "skills.strength.athletics.shift"
-* 13: "skills.strength.brawn.isSpecialized"
-* 14: "skills.strength.brawn.modifier"
-* 15: "skills.strength.brawn.shift"
-* 16: "skills.strength.intimidation.isSpecialized"
-* 17: "skills.strength.intimidation.modifier"
-* 18: "skills.strength.intimidation.shift"
-* 19: "skills.strength.might.isSpecialized"
-* 20: "skills.strength.might.modifier"
-* 21: "skills.strength.might.shift"
-* 22: "skills.speed.acrobatics.isSpecialized"
-* 23: "skills.speed.acrobatics.modifier"
-* 24: "skills.speed.acrobatics.shift"
-* 25: "skills.speed.driving.isSpecialized"
-* 26: "skills.speed.driving.modifier"
-* 27: "skills.speed.driving.shift"
-* 28: "skills.speed.finesse.isSpecialized"
-* 29: "skills.speed.finesse.modifier"
-* 30: "skills.speed.finesse.shift"
-* 31: "skills.speed.infiltration.isSpecialized"
-* 32: "skills.speed.infiltration.modifier"
-* 33: "skills.speed.infiltration.shift"
-* 34: "skills.speed.targeting.isSpecialized"
-* 35: "skills.speed.targeting.modifier"
-* 36: "skills.speed.targeting.shift"
-* 37: "skills.smarts.alertness.isSpecialized"
-* 38: "skills.smarts.alertness.modifier"
-* 39: "skills.smarts.alertness.shift"
-* 40: "skills.smarts.culture.isSpecialized"
-* 41: "skills.smarts.culture.modifier"
-* 42: "skills.smarts.culture.shift"
-* 43: "skills.smarts.science.isSpecialized"
-* 44: "skills.smarts.science.modifier"
-* 45: "skills.smarts.science.shift"
-* 46: "skills.smarts.survival.isSpecialized"
-* 47: "skills.smarts.survival.modifier"
-* 48: "skills.smarts.survival.shift"
-* 49: "skills.smarts.technology.isSpecialized"
-* 50: "skills.smarts.technology.modifier"
-* 51: "skills.smarts.technology.shift"
-* 52: "skills.social.animalHandling.isSpecialized"
-* 53: "skills.social.animalHandling.modifier"
-* 54: "skills.social.animalHandling.shift"
-* 55: "skills.social.deception.isSpecialized"
-* 56: "skills.social.deception.modifier"
-* 57: "skills.social.deception.shift"
-* 58: "skills.social.performance.isSpecialized"
-* 59: "skills.social.performance.modifier"
-* 60: "skills.social.performance.shift"
-* 61: "skills.social.persuasion.isSpecialized"
-* 62: "skills.social.persuasion.modifier"
-* 63: "skills.social.persuasion.shift"
-* 64: "skills.social.streetwise.isSpecialized"
-* 65: "skills.social.streetwise.modifier"
-* 66: "skills.social.streetwise.shift"
-* 67: "languages"
-* 68: "background.pronouns"
-* 69: "background.role"
-* 70: "background.color"
-* 71: "bonuses.cleverness"
-* 72: "bonuses.evasion"
-* 73: "bonuses.toughness"
-* 74: "bonuses.willpower"
-* 75: "essences.strength"
-* 76: "essences.speed"
-* 77: "essences.social"
-* 78: "essences.smarts"
-* 79: "level"
-* 80: "notes"
+*system.description
+*system.health.max
+*system.health.min
+*system.health.value
+*system.initiative
+*system.movement.aerial
+*system.movement.ground
+*system.movement.swim
+*system.size
+*system.skills.strength.athletics.isSpecialized
+*system.skills.strength.athletics.modifier
+*system.skills.strength.athletics.shift
+*system.skills.strength.brawn.isSpecialized
+*system.skills.strength.brawn.modifier
+*system.skills.strength.brawn.shift
+*system.skills.strength.intimidation.isSpecialized
+*system.skills.strength.intimidation.modifier
+*system.skills.strength.intimidation.shift
+*system.skills.strength.might.isSpecialized
+*system.skills.strength.might.modifier
+*system.skills.strength.might.shift
+*system.skills.speed.acrobatics.isSpecialized
+*system.skills.speed.acrobatics.modifier
+*system.skills.speed.acrobatics.shift
+*system.skills.speed.driving.isSpecialized
+*system.skills.speed.driving.modifier
+*system.skills.speed.driving.shift
+*system.skills.speed.finesse.isSpecialized
+*system.skills.speed.finesse.modifier
+*system.skills.speed.finesse.shift
+*system.skills.speed.infiltration.isSpecialized
+*system.skills.speed.infiltration.modifier
+*system.skills.speed.infiltration.shift
+*system.skills.speed.targeting.isSpecialized
+*system.skills.speed.targeting.modifier
+*system.skills.speed.targeting.shift
+*system.skills.smarts.alertness.isSpecialized
+*system.skills.smarts.alertness.modifier
+*system.skills.smarts.alertness.shift
+*system.skills.smarts.culture.isSpecialized
+*system.skills.smarts.culture.modifier
+*system.skills.smarts.culture.shift
+*system.skills.smarts.science.isSpecialized
+*system.skills.smarts.science.modifier
+*system.skills.smarts.science.shift
+*system.skills.smarts.survival.isSpecialized
+*system.skills.smarts.survival.modifier
+*system.skills.smarts.survival.shift
+*system.skills.smarts.technology.isSpecialized
+*system.skills.smarts.technology.modifier
+*system.skills.smarts.technology.shift
+*system.skills.social.animalHandling.isSpecialized
+*system.skills.social.animalHandling.modifier
+*system.skills.social.animalHandling.shift
+*system.skills.social.deception.isSpecialized
+*system.skills.social.deception.modifier
+*system.skills.social.deception.shift
+*system.skills.social.performance.isSpecialized
+*system.skills.social.performance.modifier
+*system.skills.social.performance.shift
+*system.skills.social.persuasion.isSpecialized
+*system.skills.social.persuasion.modifier
+*system.skills.social.persuasion.shift
+*system.skills.social.streetwise.isSpecialized
+*system.skills.social.streetwise.modifier
+*system.skills.social.streetwise.shift
+*system.languages
+*system.background.pronouns
+*system.background.role
+*system.background.color
+*system.bonuses.cleverness
+*system.bonuses.evasion
+*system.bonuses.toughness
+*system.bonuses.willpower
+*system.essences.strength
+*system.essences.speed
+*system.essences.social
+*system.essences.smarts
+*system.level
+*system.notes
 
 ## GI Joe Actor
-* 0: "conditioning"
-* 1: "description"
-* 2: "health.max"
-* 3: "health.min"
-* 4: "health.value"
-* 5: "initiative"
-* 6: "movement.aerial"
-* 7: "movement.ground"
-* 8: "movement.swim"
-* 9: "size"
-* 10: "skills.strength.athletics.isSpecialized"
-* 11: "skills.strength.athletics.modifier"
-* 12: "skills.strength.athletics.shift"
-* 13: "skills.strength.brawn.isSpecialized"
-* 14: "skills.strength.brawn.modifier"
-* 15: "skills.strength.brawn.shift"
-* 16: "skills.strength.intimidation.isSpecialized"
-* 17: "skills.strength.intimidation.modifier"
-* 18: "skills.strength.intimidation.shift"
-* 19: "skills.strength.might.isSpecialized"
-* 20: "skills.strength.might.modifier"
-* 21: "skills.strength.might.shift"
-* 22: "skills.speed.acrobatics.isSpecialized"
-* 23: "skills.speed.acrobatics.modifier"
-* 24: "skills.speed.acrobatics.shift"
-* 25: "skills.speed.driving.isSpecialized"
-* 26: "skills.speed.driving.modifier"
-* 27: "skills.speed.driving.shift"
-* 28: "skills.speed.finesse.isSpecialized"
-* 29: "skills.speed.finesse.modifier"
-* 30: "skills.speed.finesse.shift"
-* 31: "skills.speed.infiltration.isSpecialized"
-* 32: "skills.speed.infiltration.modifier"
-* 33: "skills.speed.infiltration.shift"
-* 34: "skills.speed.targeting.isSpecialized"
-* 35: "skills.speed.targeting.modifier"
-* 36: "skills.speed.targeting.shift"
-* 37: "skills.smarts.alertness.isSpecialized"
-* 38: "skills.smarts.alertness.modifier"
-* 39: "skills.smarts.alertness.shift"
-* 40: "skills.smarts.culture.isSpecialized"
-* 41: "skills.smarts.culture.modifier"
-* 42: "skills.smarts.culture.shift"
-* 43: "skills.smarts.science.isSpecialized"
-* 44: "skills.smarts.science.modifier"
-* 45: "skills.smarts.science.shift"
-* 46: "skills.smarts.survival.isSpecialized"
-* 47: "skills.smarts.survival.modifier"
-* 48: "skills.smarts.survival.shift"
-* 49: "skills.smarts.technology.isSpecialized"
-* 50: "skills.smarts.technology.modifier"
-* 51: "skills.smarts.technology.shift"
-* 52: "skills.social.animalHandling.isSpecialized"
-* 53: "skills.social.animalHandling.modifier"
-* 54: "skills.social.animalHandling.shift"
-* 55: "skills.social.deception.isSpecialized"
-* 56: "skills.social.deception.modifier"
-* 57: "skills.social.deception.shift"
-* 58: "skills.social.performance.isSpecialized"
-* 59: "skills.social.performance.modifier"
-* 60: "skills.social.performance.shift"
-* 61: "skills.social.persuasion.isSpecialized"
-* 62: "skills.social.persuasion.modifier"
-* 63: "skills.social.persuasion.shift"
-* 64: "skills.social.streetwise.isSpecialized"
-* 65: "skills.social.streetwise.modifier"
-* 66: "skills.social.streetwise.shift"
-* 67: "languages"
-* 68: "background.pronouns"
-* 69: "background.role"
-* 70: "background.color"
-* 71: "bonuses.cleverness"
-* 72: "bonuses.evasion"
-* 73: "bonuses.toughness"
-* 74: "bonuses.willpower"
-* 75: "essences.strength"
-* 76: "essences.speed"
-* 77: "essences.social"
-* 78: "essences.smarts"
-* 79: "level"
-* 80: "notes"
+*system.conditioning
+*system.description
+*system.health.max
+*system.health.min
+*system.health.value
+*system.initiative
+*system.movement.aerial
+*system.movement.ground
+*system.movement.swim
+*system.size
+*system.skills.strength.athletics.isSpecialized
+*system.skills.strength.athletics.modifier
+*system.skills.strength.athletics.shift
+*system.skills.strength.brawn.isSpecialized
+*system.skills.strength.brawn.modifier
+*system.skills.strength.brawn.shift
+*system.skills.strength.intimidation.isSpecialized
+*system.skills.strength.intimidation.modifier
+*system.skills.strength.intimidation.shift
+*system.skills.strength.might.isSpecialized
+*system.skills.strength.might.modifier
+*system.skills.strength.might.shift
+*system.skills.speed.acrobatics.isSpecialized
+*system.skills.speed.acrobatics.modifier
+*system.skills.speed.acrobatics.shift
+*system.skills.speed.driving.isSpecialized
+*system.skills.speed.driving.modifier
+*system.skills.speed.driving.shift
+*system.skills.speed.finesse.isSpecialized
+*system.skills.speed.finesse.modifier
+*system.skills.speed.finesse.shift
+*system.skills.speed.infiltration.isSpecialized
+*system.skills.speed.infiltration.modifier
+*system.skills.speed.infiltration.shift
+*system.skills.speed.targeting.isSpecialized
+*system.skills.speed.targeting.modifier
+*system.skills.speed.targeting.shift
+*system.skills.smarts.alertness.isSpecialized
+*system.skills.smarts.alertness.modifier
+*system.skills.smarts.alertness.shift
+*system.skills.smarts.culture.isSpecialized
+*system.skills.smarts.culture.modifier
+*system.skills.smarts.culture.shift
+*system.skills.smarts.science.isSpecialized
+*system.skills.smarts.science.modifier
+*system.skills.smarts.science.shift
+*system.skills.smarts.survival.isSpecialized
+*system.skills.smarts.survival.modifier
+*system.skills.smarts.survival.shift
+*system.skills.smarts.technology.isSpecialized
+*system.skills.smarts.technology.modifier
+*system.skills.smarts.technology.shift
+*system.skills.social.animalHandling.isSpecialized
+*system.skills.social.animalHandling.modifier
+*system.skills.social.animalHandling.shift
+*system.skills.social.deception.isSpecialized
+*system.skills.social.deception.modifier
+*system.skills.social.deception.shift
+*system.skills.social.performance.isSpecialized
+*system.skills.social.performance.modifier
+*system.skills.social.performance.shift
+*system.skills.social.persuasion.isSpecialized
+*system.skills.social.persuasion.modifier
+*system.skills.social.persuasion.shift
+*system.skills.social.streetwise.isSpecialized
+*system.skills.social.streetwise.modifier
+*system.skills.social.streetwise.shift
+*system.languages
+*system.background.pronouns
+*system.background.role
+*system.background.color
+*system.bonuses.cleverness
+*system.bonuses.evasion
+*system.bonuses.toughness
+*system.bonuses.willpower
+*system.essences.strength
+*system.essences.speed
+*system.essences.social
+*system.essences.smarts
+*system.level
+*system.notes
 
 ## Transformer Actor
-* 0: "conditioning"
-* 1: "description"
-* 2: "health.max"
-* 3: "health.min"
-* 4: "health.value"
-* 5: "initiative"
-* 6: "movement.aerial"
-* 7: "movement.ground"
-* 8: "movement.swim"
-* 9: "size"
-* 10: "skills.strength.athletics.isSpecialized"
-* 11: "skills.strength.athletics.modifier"
-* 12: "skills.strength.athletics.shift"
-* 13: "skills.strength.brawn.isSpecialized"
-* 14: "skills.strength.brawn.modifier"
-* 15: "skills.strength.brawn.shift"
-* 16: "skills.strength.intimidation.isSpecialized"
-* 17: "skills.strength.intimidation.modifier"
-* 18: "skills.strength.intimidation.shift"
-* 19: "skills.strength.might.isSpecialized"
-* 20: "skills.strength.might.modifier"
-* 21: "skills.strength.might.shift"
-* 22: "skills.speed.acrobatics.isSpecialized"
-* 23: "skills.speed.acrobatics.modifier"
-* 24: "skills.speed.acrobatics.shift"
-* 25: "skills.speed.driving.isSpecialized"
-* 26: "skills.speed.driving.modifier"
-* 27: "skills.speed.driving.shift"
-* 28: "skills.speed.finesse.isSpecialized"
-* 29: "skills.speed.finesse.modifier"
-* 30: "skills.speed.finesse.shift"
-* 31: "skills.speed.infiltration.isSpecialized"
-* 32: "skills.speed.infiltration.modifier"
-* 33: "skills.speed.infiltration.shift"
-* 34: "skills.speed.targeting.isSpecialized"
-* 35: "skills.speed.targeting.modifier"
-* 36: "skills.speed.targeting.shift"
-* 37: "skills.smarts.alertness.isSpecialized"
-* 38: "skills.smarts.alertness.modifier"
-* 39: "skills.smarts.alertness.shift"
-* 40: "skills.smarts.culture.isSpecialized"
-* 41: "skills.smarts.culture.modifier"
-* 42: "skills.smarts.culture.shift"
-* 43: "skills.smarts.science.isSpecialized"
-* 44: "skills.smarts.science.modifier"
-* 45: "skills.smarts.science.shift"
-* 46: "skills.smarts.survival.isSpecialized"
-* 47: "skills.smarts.survival.modifier"
-* 48: "skills.smarts.survival.shift"
-* 49: "skills.smarts.technology.isSpecialized"
-* 50: "skills.smarts.technology.modifier"
-* 51: "skills.smarts.technology.shift"
-* 52: "skills.social.animalHandling.isSpecialized"
-* 53: "skills.social.animalHandling.modifier"
-* 54: "skills.social.animalHandling.shift"
-* 55: "skills.social.deception.isSpecialized"
-* 56: "skills.social.deception.modifier"
-* 57: "skills.social.deception.shift"
-* 58: "skills.social.performance.isSpecialized"
-* 59: "skills.social.performance.modifier"
-* 60: "skills.social.performance.shift"
-* 61: "skills.social.persuasion.isSpecialized"
-* 62: "skills.social.persuasion.modifier"
-* 63: "skills.social.persuasion.shift"
-* 64: "skills.social.streetwise.isSpecialized"
-* 65: "skills.social.streetwise.modifier"
-* 66: "skills.social.streetwise.shift"
-* 67: "languages"
-* 68: "background.pronouns"
-* 69: "background.role"
-* 70: "background.color"
-* 71: "bonuses.cleverness"
-* 72: "bonuses.evasion"
-* 73: "bonuses.toughness"
-* 74: "bonuses.willpower"
-* 75: "essences.strength"
-* 76: "essences.speed"
-* 77: "essences.social"
-* 78: "essences.smarts"
-* 79: "level"
-* 80: "notes"
-* 81: "energon"
-* 82: "externalHardpoints"
-* 83: "internalHarpoints"
-* 84: "transformerFaction"
+*system.conditioning
+*system.description
+*system.health.max
+*system.health.min
+*system.health.value
+*system.initiative
+*system.movement.aerial
+*system.movement.ground
+*system.movement.swim
+*system.size
+*system.skills.strength.athletics.isSpecialized
+*system.skills.strength.athletics.modifier
+*system.skills.strength.athletics.shift
+*system.skills.strength.brawn.isSpecialized
+*system.skills.strength.brawn.modifier
+*system.skills.strength.brawn.shift
+*system.skills.strength.intimidation.isSpecialized
+*system.skills.strength.intimidation.modifier
+*system.skills.strength.intimidation.shift
+*system.skills.strength.might.isSpecialized
+*system.skills.strength.might.modifier
+*system.skills.strength.might.shift
+*system.skills.speed.acrobatics.isSpecialized
+*system.skills.speed.acrobatics.modifier
+*system.skills.speed.acrobatics.shift
+*system.skills.speed.driving.isSpecialized
+*system.skills.speed.driving.modifier
+*system.skills.speed.driving.shift
+*system.skills.speed.finesse.isSpecialized
+*system.skills.speed.finesse.modifier
+*system.skills.speed.finesse.shift
+*system.skills.speed.infiltration.isSpecialized
+*system.skills.speed.infiltration.modifier
+*system.skills.speed.infiltration.shift
+*system.skills.speed.targeting.isSpecialized
+*system.skills.speed.targeting.modifier
+*system.skills.speed.targeting.shift
+*system.skills.smarts.alertness.isSpecialized
+*system.skills.smarts.alertness.modifier
+*system.skills.smarts.alertness.shift
+*system.skills.smarts.culture.isSpecialized
+*system.skills.smarts.culture.modifier
+*system.skills.smarts.culture.shift
+*system.skills.smarts.science.isSpecialized
+*system.skills.smarts.science.modifier
+*system.skills.smarts.science.shift
+*system.skills.smarts.survival.isSpecialized
+*system.skills.smarts.survival.modifier
+*system.skills.smarts.survival.shift
+*system.skills.smarts.technology.isSpecialized
+*system.skills.smarts.technology.modifier
+*system.skills.smarts.technology.shift
+*system.skills.social.animalHandling.isSpecialized
+*system.skills.social.animalHandling.modifier
+*system.skills.social.animalHandling.shift
+*system.skills.social.deception.isSpecialized
+*system.skills.social.deception.modifier
+*system.skills.social.deception.shift
+*system.skills.social.performance.isSpecialized
+*system.skills.social.performance.modifier
+*system.skills.social.performance.shift
+*system.skills.social.persuasion.isSpecialized
+*system.skills.social.persuasion.modifier
+*system.skills.social.persuasion.shift
+*system.skills.social.streetwise.isSpecialized
+*system.skills.social.streetwise.modifier
+*system.skills.social.streetwise.shift
+*system.languages
+*system.background.pronouns
+*system.background.role
+*system.background.color
+*system.bonuses.cleverness
+*system.bonuses.evasion
+*system.bonuses.toughness
+*system.bonuses.willpower
+*system.essences.strength
+*system.essences.speed
+*system.essences.social
+*system.essences.smarts
+*system.level
+*system.notes
+*system.energon
+*system.externalHardpoints
+*system.internalHarpoints
+*system.transformerFaction
