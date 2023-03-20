@@ -1,4 +1,4 @@
-Here are the current fields that can be changed with Active Effects. 
+Here are the current fields that can be changed with Active Effects. Use system.<field> to access them in Active Effects. 
 
 ## Power Rangers Actor
 * conditioning
