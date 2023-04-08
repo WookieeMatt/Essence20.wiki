@@ -1,6 +1,8 @@
 Example PR: https://github.com/WookieeMatt/Essence20/pull/353
 
-- `template.json` - Add the item to the Item section
+- `template.json`
+  - Add the item name to the `Item.types` section
+  - Add the item data to `Item.<name>`
 - Create `templates/item/item-<name>-sheet.hbs`
 - `module/sheets/actor-sheet.mjs` - In `_prepareItems()`, add item list, switch case, and store in `context`.
 - `lang/en.json` - In the `ITEM` section, add `TypeMyitem`. Note the capitalization. This allows the item to show up in the "Create Item" dropdown menu.
