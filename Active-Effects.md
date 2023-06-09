@@ -34,12 +34,22 @@ Actors: Power Ranger, GI JOE, Transformer, Pony, NPC, Vehicle, Zord, Megaform Zo
 | system.defenses.toughness.morphed | Number|
 | system.defenses.cleverness.name | String|
 | system.description | String |
+| system.essenceShifts.smarts.shiftDown | Number |
+| system.essenceShifts.smarts.shiftUp | Number |
+| system.essenceShifts.social.shiftDown | Number |
+| system.essenceShifts.social.shiftUp | Number |
+| system.essenceShifts.speed.shiftDown | Number |
+| system.essenceShifts.speed.shiftUp | Number |
+| system.essenceShifts.strength.shiftDown | Number |
+| system.essenceShifts.strength.shiftUp | Number |
 | system.health.max | Number |
 | system.health.min | Number |
 | system.health.value | Number |
+| system.initiative.edge | Boolean |
 | system.initiative.modifier | Number |
 | system.initiative.shiftDown | Number |
 | system.initiative.shiftUp | Number |
+| system.initiative.snag | Boolean |
 | system.isMorphed | Boolean |
 | system.isTransformed | Boolean |
 | system.movement.aerial.altMode | Number |
