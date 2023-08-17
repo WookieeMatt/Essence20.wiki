@@ -12,8 +12,9 @@
 * `fvtt package pack "compendiumName" ` (this is the name of the folder)
   
 This will put all existing items into the Compendium that you are working on. 
-![image](https://github.com/WookieeMatt/Essence20/assets/71140111/9cdffee5-6207-4086-9593-e09876e954ea)
 It should look like this. 
+![image](https://github.com/WookieeMatt/Essence20/assets/71140111/9cdffee5-6207-4086-9593-e09876e954ea)
+
 6. Open Foundry and enter the items you are working on. When you are done close Foundry and run the following:
 fvtt package unpack "compendiumName" 
 Then in C:\Users\<username>\AppData\Local\FoundryVTT\Data\systems\essence20\packs\<compendiumName>
