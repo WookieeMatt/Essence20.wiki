@@ -18,7 +18,7 @@
 * prcrbitems  Power Rangers Core Rulebook
 * sssitems    Sgt Slaughter Sourcebook
 * tfcrbitems  Transformers Core Rulebook
-This will put all existing items into the Compendium that you are working on. 
+<p>This will put all existing items into the Compendium that you are working on. 
 It should look like this. 
 ![image](https://github.com/WookieeMatt/Essence20/assets/71140111/9cdffee5-6207-4086-9593-e09876e954ea)
 
