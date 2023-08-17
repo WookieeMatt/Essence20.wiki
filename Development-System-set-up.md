@@ -10,14 +10,14 @@
 * `fvtt configure view (it should look like the following)
 ![image](https://github.com/WookieeMatt/Essence20/assets/71140111/910bc498-4e94-4282-8fdd-5d2438f70ae6)
 * `fvtt package pack "compendiumName" ` (this is the name of the folder)
-*atsitems    Across the Stars
-*ccitems     Cobra Codex
-*fgtaaitems  Field Guide to Action and Adventure
-*gijcrbitems GI Joe Core Rulebook
-*mlpcrbitems My Little Pony Core Rulebook
-*prcrbitems  Power Rangers Core Rulebook
-*sssitems    Sgt Slaughter Sourcebook
-*tfcrbitems  Transformers Core Rulebook
+* atsitems    Across the Stars
+* ccitems     Cobra Codex
+* fgtaaitems  Field Guide to Action and Adventure
+* gijcrbitems GI Joe Core Rulebook
+* mlpcrbitems My Little Pony Core Rulebook
+* prcrbitems  Power Rangers Core Rulebook
+* sssitems    Sgt Slaughter Sourcebook
+* tfcrbitems  Transformers Core Rulebook
 This will put all existing items into the Compendium that you are working on. 
 It should look like this. 
 ![image](https://github.com/WookieeMatt/Essence20/assets/71140111/9cdffee5-6207-4086-9593-e09876e954ea)
