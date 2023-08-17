@@ -1,8 +1,11 @@
+# Base Setup
 1. Install GitHub Desktop [GitHub Desktop | Simple collaboration from your desktop](https://desktop.github.com/)
 2. Install Visual Studio Code [Visual Studio Code - Code Editing. Redefined](https://code.visualstudio.com/)
 3. In Github Desktop, go to File-Clone Repository and enter the URL https://github.com/foundryvtt/foundryvtt-cli.git and sync it wherever you would like on your system. 
 4. Still in GitHub Desktop, once again go to File-Clone Repository and enter the URL https://github.com/WookieeMatt/Essence20.git, For ease you should sync that to C:\users\<username>\AppData\Local\FoundryVTT\Data\systems\essence20 
 5. Set the Current Repository to Essence20, set the Current Branch to heads/beta, and then do Branch-New Branch and name it appropriately (pr-equipment would work)
+
+# Compendium Work Setup
 6. In Visual Studio Code, navigate to where you are syncing the Foundry VTT CLI and then run in the terminal window. 
 * `npm install -g @foundryvtt/foundryvtt-cli`
 * `fvtt configure set installPath 'C:/Program Files/Foundry Virtual Tabletop'`
