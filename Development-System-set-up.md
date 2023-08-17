@@ -5,8 +5,8 @@
 5. Set the Current Repository to Essence20, set the Current Branch to heads/beta, and then do Branch-New Branch and name it appropriately (pr-equipment would work)
 6. In Visual Studio Code, navigate to where you are syncing the Foundry VTT CLI and then run in the terminal window. 
 * `npm install -g @foundryvtt/foundryvtt-cli`
-* `fvtt configure set installPath: 'C:/Program Files/Foundry Virtual Tabletop'`
-* `fvtt configure set dataPath: 'c:/users/<username>/AppData/Local/FoundryVTT'`
+* `fvtt configure set installPath 'C:/Program Files/Foundry Virtual Tabletop'`
+* `fvtt configure set dataPath 'c:/users/<username>/AppData/Local/FoundryVTT'`
 * `fvtt package workon "essence20" --type "System"`
 * `fvtt configure view (it should look like the following)
 ![image](https://github.com/WookieeMatt/Essence20/assets/71140111/910bc498-4e94-4282-8fdd-5d2438f70ae6)
