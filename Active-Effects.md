@@ -247,7 +247,6 @@ Actors: Power Ranger, GI JOE, Transformer, Pony
 ## Transformer
 | Attribute Key| Type        |
 | ------------ | ----------- |
-| system.energon | Number |
 | system.externalHardpoints | Number |
 | system.internalHarpoints | Number |
 | system.transformerFaction | String |
