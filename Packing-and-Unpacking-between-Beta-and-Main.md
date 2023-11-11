@@ -13,5 +13,5 @@ As only Main has the release databases, there is some work that needs to be done
 3. Do a History Comparison, more than likely keeping the database changes from the Beta side. 
 
 ## Pack Command List
-``fvtt package pack -n "atsitems"
- fvtt package pack -n "sssitems"``
+``fvtt package pack -n "atsitems"``
+``fvtt package pack -n "sssitems"``
