@@ -34,6 +34,12 @@ Actors: Power Ranger, GI JOE, Transformer, Pony, NPC, Vehicle, Zord, Megaform Zo
 | system.defenses.toughness.morphed | Number|
 | system.defenses.cleverness.name | String|
 | system.description | String |
+| system.energon.dark.value | Number |
+| system.energon.normal.max | Number |
+| system.energon.normal.value | Number |
+| system.energon.primal.value | Number |
+| system.energon.red.value | Number |
+| system.energon.synthEn.value | Number |
 | system.essenceShifts.smarts.shiftDown | Number |
 | system.essenceShifts.smarts.shiftUp | Number |
 | system.essenceShifts.social.shiftDown | Number |
@@ -42,8 +48,9 @@ Actors: Power Ranger, GI JOE, Transformer, Pony, NPC, Vehicle, Zord, Megaform Zo
 | system.essenceShifts.speed.shiftUp | Number |
 | system.essenceShifts.strength.shiftDown | Number |
 | system.essenceShifts.strength.shiftUp | Number |
+| system.health.bonus | Number |
 | system.health.max | Number |
-| system.health.min | Number |
+| system.health.origin | Number |
 | system.health.value | Number |
 | system.initiative.edge | Boolean |
 | system.initiative.modifier | Number |
@@ -67,6 +74,10 @@ Actors: Power Ranger, GI JOE, Transformer, Pony, NPC, Vehicle, Zord, Megaform Zo
 | system.movement.swim.bonus | Number |
 | system.movement.swim.morphed | Number |
 | system.movement.swim.total | Number |
+| system.powers.personal.max | Number | 
+| system.powers.personal.value | Number |
+| system.powers.sorcerous.max | Number |
+| system.powers.personal.value | Number |   
 | system.size | String |
 | system.stun.max | Number |
 | system.stun.min | Number |
