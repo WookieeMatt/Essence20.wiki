@@ -3,7 +3,7 @@ A common way to do this is via a macro. These instructions assume you're already
 
 1. Install the [Sequencer](https://foundryvtt.com/packages/sequencer) module.
 1. Install the [JB2A](https://foundryvtt.com/packages/JB2A_DnD5e) module. This is technically optional, as it just allows the macro to use a cool transformation animation, but the remainder of these instructions will assume it's been installed. Not having this installed will cause the macro script below to fail because it won't be able to find the animation file.
-1. Set up your token images to be contained in a single directory with filenames similar to `morphed_billy_cranston.webp` and `unmorphed_billy_cranston.webp`, where the token's Actor name is `Billy Cranston`. If you want to use a different image type or filename format you will have to modify the script accordingly.
+1. Set up your token images to be contained in a single directory with filenames similar to `morphed_billy_cranston.webp` and `unmorphed_billy_cranston.webp`. In this example, the associated token's Actor name would be `Billy Cranston`. If you want to use a different image type or filename format you will have to modify the script accordingly.
 1. Create a Morph/Transform macro using the script below. It will require some slight modification (see `// Comments` within.)
 1. Selecting a token and triggering the macro should transform its image. If not, checking for errors in the developer's console (hit `f12`) will probably have helpful error messages. Feel free to stop by our [support](https://discord.com/channels/1072604934312296560/1072604934811426818) channel if you have any questions or issues.
 
