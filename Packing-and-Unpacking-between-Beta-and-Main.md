@@ -13,6 +13,8 @@ As only Main has the release databases, there is some work that needs to be done
 3. Do a History Comparison, more than likely keeping the database changes from the Beta side. 
 
 ## Pack Command List
+`npm run build:db`, or, to pack individually:
+
 ``fvtt package pack -n "atsitems"``  
 ``fvtt package pack -n "ccitems"``  
 ``fvtt package pack -n "dditems"``  
@@ -27,6 +29,8 @@ As only Main has the release databases, there is some work that needs to be done
 ``fvtt package pack -n "tfcrbitems"``   
 
 ## Unpack Command List
+`npm run build:json`, or, to unpack individually:
+
 ``fvtt package unpack -n "atsitems"``  
 ``fvtt package unpack -n "ccitems"``  
 ``fvtt package unpack -n "dditems"``  
