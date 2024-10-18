@@ -33,7 +33,8 @@ async function main() {
 
     new Sequence()
         .effect()
-        // The file path string below can be replaced with any animation you'd like from here: https://library.jb2a.com/
+        // The file path string below can be replaced with any animation you'd like from here:
+        // https://library.jb2a.com/
         .file("modules/JB2A_DnD5e/Library/Generic/Lightning/StaticElectricity_02_Regular_Blue_400x400.webm")
         .atLocation(token)
         .scaleToObject(1.5)
