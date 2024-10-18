@@ -12,8 +12,8 @@ main()
 
 async function main() {
     // The basePath string below will need to be modified to match the URL/path for the directory your token images reside in.
-    // This example is hosting on The Forge, but if you're hosting locally it will look like:
-    // http://localhost:30000/<the rest of your token folder path>
+    // This example is hosting on The Forge, but if you're hosting locally it will just be the path within your Data directory
+    // where the images reside, such as 'worlds/my_world/token_images'.
     let basePath = 'https://assets.forge-vtt.com/v40vOTA3KBkJL4eUhyxhZAcH/PowerRangers/Token';
 
     let morphedString = 'morphed';
