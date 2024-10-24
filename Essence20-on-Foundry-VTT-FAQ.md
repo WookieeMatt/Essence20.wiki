@@ -4,9 +4,20 @@ The way armor is handled for Power Rangers is slightly different from the other 
 1. Go to the Effects tab of the Ranger sheet. Enable the effect of the armor type (by clicking the checkmark) that the Ranger is proficient in. An effect can be deactivated by clicking the X button. Even if the Ranger is proficient in multiple armor types, only one of these should be enabled at a time. Having more than one enabled will cause the armor effect to stack.
 1. Clicking the `Morph` button on the Skills tab should now apply the appropriate defensive bonuses. You can confirm this by hovering over any defense's value to see a breakdown of how its total is being calculated.
 
-Example: Lan is a Level 1 Blue Ranger, which gives him Light and Medium armor proficiency. Lan's player has chosen to use Medium armor, so only that effect is enabled here:
+## Example
+
+Lan is a Level 1 Blue Ranger, which gives him Light and Medium armor proficiency. Lan's player has chosen to use Medium armor, so only that effect is enabled here:
 
 ![image](https://github.com/user-attachments/assets/2b8b330a-596a-484e-9d41-52dcec3753d9)
+
+Here are Lan's defenses while in non-Morphed form:
+
+![image](https://github.com/user-attachments/assets/e69604a2-f904-4ad4-b7e9-5d6fa7bf3a90)
+
+Once the `Morph` button is clicked, Lan's +2 Toughness armor takes effect:
+
+![image](https://github.com/user-attachments/assets/bf3c7851-02d3-4dbe-a7a7-b9dcf0ffc3fb)
+
 
 # How can I make a token change its image on the fly for morphing/transforming?
 A common way to do this is via a macro. These instructions assume you're already acquainted with macros, but if not, read up on them [here](https://foundryvtt.com/article/macros/).
