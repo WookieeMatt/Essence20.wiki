@@ -7,7 +7,7 @@
 
 # Compendium Work Setup
 6. In Visual Studio Code, navigate to where you are syncing the Foundry VTT CLI and then run in the terminal window. 
-* `npm install -g @foundryvtt/foundryvtt-cli@0.0.9`
+* `npm install -g @foundryvtt/foundryvtt-cli@1.0.2`
 * `fvtt configure set installPath 'C:/Program Files/Foundry Virtual Tabletop'`
 * `fvtt configure set dataPath 'c:/users/<username>/AppData/Local/FoundryVTT'`
 * `fvtt package workon "essence20" --type "System"`
