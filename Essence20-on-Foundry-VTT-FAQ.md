@@ -20,7 +20,14 @@ Once the `Morph` button is clicked, Lan's +2 Toughness armor takes effect:
 
 
 # How can I make a token change its image on the fly for morphing/transforming?
-A common way to do this is via a macro. These instructions assume you're already acquainted with macros, but if not, read up on them [here](https://foundryvtt.com/article/macros/).
+We now support transforming tokens for both morphing and transforming!
+
+For morphing, go into the actor's sheet options (top right of the sheet) and supply an image for the "Morphed Token Image" input. This input only appears if morphing is enabled for the actor. Note: you may have to close and reopen the options dialog after checking the box to allow morphing in order to see the image input.
+
+For transforming, a token image input can be found on the Alt-Mode items the actor has. This way, an actor can use different images depending on which mode they're currently in.
+
+## Using macros
+Alternatively, a macro can be used if you want to take advantage of transition animations. These instructions assume you're already acquainted with macros, but if not, read up on them [here](https://foundryvtt.com/article/macros/).
 
 1. Install the [Sequencer](https://foundryvtt.com/packages/sequencer) module.
 1. Install the [JB2A](https://foundryvtt.com/packages/JB2A_DnD5e) module. This is technically optional, as it just allows the macro to use a cool transformation animation, but the remainder of these instructions will assume it's been installed. Not having this installed will cause the macro script below to fail because it won't be able to find the animation file.
