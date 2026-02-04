@@ -26,51 +26,59 @@ For morphing, go into the actor's sheet options (top right of the sheet) and sup
 
 For transforming, a token image input can be found on the Alt-Mode items the actor has. This way, an actor can use different images depending on which mode they're currently in.
 
-## Using macros
-Alternatively, a macro can be used if you want to take advantage of transition animations. These instructions assume you're already acquainted with macros, but if not, read up on them [here](https://foundryvtt.com/article/macros/).
+## Using a macro to animate token transformations
+A macro can be used if you want to take advantage of transition animations. These instructions assume you're already acquainted with macros, but if not, read up on them [here](https://foundryvtt.com/article/macros/).
 
 1. Install the [Sequencer](https://foundryvtt.com/packages/sequencer) module.
-1. Install the [JB2A](https://foundryvtt.com/packages/JB2A_DnD5e) module. This is technically optional, as it just allows the macro to use a cool transformation animation, but the remainder of these instructions will assume it's been installed. Not having this installed will cause the macro script below to fail because it won't be able to find the animation file.
-1. Set up your token images to be contained in a single directory with filenames similar to `morphed_billy_cranston.webp` and `unmorphed_billy_cranston.webp`. In this example, the associated token's Actor name would be `Billy Cranston`. If you want to use a different image type or filename format you will have to modify the script accordingly.
-1. Create a Morph/Transform macro using the script below. It will require some slight modification (see `// Comments` within.)
-1. Selecting a token and triggering the macro should transform its image. If not, checking for errors in the developer's console (hit `f12`) will probably have helpful error messages. Feel free to stop by our [support](https://discord.com/channels/1072604934312296560/1072604934811426818) channel if you have any questions or issues.
+1. Install the [JB2A](https://foundryvtt.com/packages/JB2A_DnD5e) module.
+1. Create a Morph/Transform macro using the script below.
+1. Selecting a morphable/transformable token and triggering the macro should play an animation and change its image. If not, checking for errors in the developer's console (hit `f12`) will probably have helpful error messages. Feel free to stop by our [support](https://discord.com/channels/1072604934312296560/1072604934811426818) channel if you have any questions or issues.
+1. Feel free to change the Sequence operations to customize the animation (see comments).
 
 ```js
 main()
 
 async function main() {
-    // The basePath string below will need to be modified to match the URL/path for the directory your token images
-    // reside in.
-    // This example is hosting on The Forge, but if you're hosting locally it will just be the path within your
-    // Data directory where the images reside, such as 'worlds/my_world/token_images'.
-    let basePath = 'https://assets.forge-vtt.com/v40vOTA3KBkJL4eUhyxhZAcH/PowerRangers/Token';
+  const actor = token.actor;
+  
+  let newImage = null;
+  if (actor.system.isMorphed) {
+    newImage = actor.system.image.unmorphed;
+  } else {
+    await actor.update ({
+      "system.image.unmorphed": actor.prototypeToken.texture.src,
+    });
+    newImage = actor.system.image.morphed;
+  }
 
-    let morphedString = 'morphed';
-    let unMorphedString = 'unmorphed';
+  changeTokenImage(actor, newImage);
 
-    if (!token) {
-        ui.notifications.error("Please select a Token first!");
-        return;
-    }
-    let myTokenActorName = (actor.name).toLowerCase().replace(/ /g, "_");
+  await actor.update({
+    "system.isMorphed": !actor.system.isMorphed,
+  });
+}
 
-    let morphed = basePath.concat('/', morphedString, '_', myTokenActorName, ".webp");
-    let unMorphed = basePath.concat('/', unMorphedString, '_', myTokenActorName, ".webp");
-
-    let img = token.document.texture.src === unMorphed ? morphed : unMorphed;
-
+/**
+ * Changes the image for all tokens tied to the actor
+ * @param {Actor} actor The actor who is changing
+ * @param {String} newImage The location of the image file
+ */
+function changeTokenImage(actor, newImage){
+  const tokens = actor?.getActiveTokens();
+  for (const token of tokens) {
     new Sequence()
         .effect()
-        // The file path string below can be replaced with any animation you'd like from here:
-        // https://library.jb2a.com/
-        .file("modules/JB2A_DnD5e/Library/Generic/Lightning/StaticElectricity_02_Regular_Blue_400x400.webm")
+        .file("modules/JB2A_DnD5e/Library/Generic/Marker/EnergyStrands_01_Regular_Blue_600x600.webm") // Use any animation file here
         .atLocation(token)
-        .scaleToObject(1.5)
-        .randomRotation()
-        .wait(1500)
+        .scaleToObject(1.5) // Animation size
+        .randomRotation()   // Remove for consistent animation orientation 
+        .wait(1500)         // Delay between starting the animation and changing the token
         .thenDo(() => {
-            token.document.update({ "texture.src": img });
+          token.document.update({
+            "texture.src": newImage,
+          });
         })
         .play()
+  }
 }
 ```
