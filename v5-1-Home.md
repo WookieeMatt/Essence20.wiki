@@ -17,7 +17,7 @@ both players and GMs.
 | [Essence20 on Foundry VTT FAQ](v5-1-Essence20-on-Foundry-VTT-FAQ) | Power Ranger armour, and morph/transform token images |
 | [Collapsible item container displayed fields and chips](v5-1-Collapsible-item-container-displayed-fields-and-chips) | What each item type showed when expanded |
 | [Development System set up](v5-1-Development-System-set-up) | Setting up a working copy |
-| [Packing and Unpacking between Beta and Main](v5-1-Packing-and-Unpacking-between-Beta-and-Main) | Moving compendium changes between branches |
+| [Packing and Unpacking between Beta and Main](v5.1-Packing-and-Unpacking-between-Beta-and-Main) | Moving compendium changes between branches |
 | [Setting up Token Action HUD dev environment](v5-1-Setting-up-Token-Action-HUD-dev-environment) | |
 | [Steps For Creating a New Actor](v5-1-Steps-For-Creating-a-New-Actor) | |
 | [Steps For Creating a New Item](v5-1-Steps-For-Creating-a-New-Item) | |
