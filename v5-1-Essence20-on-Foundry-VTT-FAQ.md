@@ -1,3 +1,8 @@
+> **Essence20 v5.1 documentation.** These pages describe the released v5.1 system and are
+> kept for reference. For the current documentation, see the [wiki home](Home).
+
+---
+
 # How does armor work for Power Rangers?
 The way armor is handled for Power Rangers is slightly different from the other flavors of Essence20. Instead of equipping an Armor item onto a Ranger to increase their defenses, it is instead applied when they Morph. Here's what you need to do:
 1. Drop the `It's Morphin Time!` Perk from the compendium onto the Ranger sheet

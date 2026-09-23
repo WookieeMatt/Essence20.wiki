@@ -1,3 +1,8 @@
+> **Essence20 v5.1 documentation.** These pages describe the released v5.1 system and are
+> kept for reference. For the current documentation, see the [wiki home](Home).
+
+---
+
 Example PR: https://github.com/WookieeMatt/Essence20/pull/353
 
 - `template.json`
