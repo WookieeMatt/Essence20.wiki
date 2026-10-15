@@ -20,6 +20,7 @@
 - [Parties and Squads](Parties-and-Squads)
 - [Active Effects](Active-Effects)
 - [Effect Key Reference](Active-Effect-Key-Reference)
+- [Rules Editor](Rules-Editor)
 - [Enrichers and Macros](Enrichers-and-Macros)
 - [Modules and Compatibility](Modules-and-Compatibility)
 - [Guided Tours](Guided-Tours)
